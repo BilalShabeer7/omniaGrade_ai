@@ -1,0 +1,11 @@
+streamlit
+groq
+pdfplumber
+pytesseract
+Pillow
+numpy
+scikit-learn
+sentence-transformers
+openpyxl
+reportlab
+pytest
